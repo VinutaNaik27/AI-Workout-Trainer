@@ -4,6 +4,8 @@ venv/
 # Environment Variables
 .env
 
+gym.db
+
 # Python Cache
 __pycache__/
 
