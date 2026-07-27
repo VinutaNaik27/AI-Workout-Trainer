@@ -1,0 +1,11 @@
+streamlit
+mediapipe
+opencv-python
+streamlit-webrtc
+google-generativeai
+pandas
+numpy
+plotly
+av
+protobuf
+Pillow
